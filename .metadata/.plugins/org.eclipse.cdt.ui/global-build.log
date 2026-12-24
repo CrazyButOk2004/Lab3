@@ -1,0 +1,24 @@
+11:48:20 **** Incremental Build of configuration Debug for project lab3_6.1_CM7 ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m7 -std=gnu11 -g3 -DDEBUG -DCORE_CM7 -DUSE_HAL_DRIVER -DSTM32H747xx -c -I../Core/Inc -I../../Drivers/STM32H7xx_HAL_Driver/Inc -I../../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I../../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I../../Drivers/CMSIS/Include -I../FATFS/Target -I../FATFS/App -I../../Middlewares/Third_Party/FatFs/src -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "lab3_6.1_CM7.elf" @"objects.list"   -mcpu=cortex-m7 -T"C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\STM32H747XIHX_FLASH.ld" --specs=nosys.specs -Wl,-Map="lab3_6.1_CM7.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv5-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: lab3_6.1_CM7.elf
+ 
+arm-none-eabi-objdump -h -S  lab3_6.1_CM7.elf  > "lab3_6.1_CM7.list"
+arm-none-eabi-objcopy  -O binary  lab3_6.1_CM7.elf  "lab3_6.1_CM7.bin"
+arm-none-eabi-size   lab3_6.1_CM7.elf 
+   text	   data	    bss	    dec	    hex	filename
+  38980	     24	   2880	  41884	   a39c	lab3_6.1_CM7.elf
+Finished building: default.size.stdout
+ 
+Finished building: lab3_6.1_CM7.bin
+ 
+Finished building: lab3_6.1_CM7.list
+ 
+11:49:20 **** Incremental Build of configuration Debug for project lab3_6.1_CM7 ****
+make -j16 all 
+arm-none-eabi-size   lab3_6.1_CM7.elf 
+   text	   data	    bss	    dec	    hex	filename
+  38980	     24	   2880	  41884	   a39c	lab3_6.1_CM7.elf
+Finished building: default.size.stdout
+ 

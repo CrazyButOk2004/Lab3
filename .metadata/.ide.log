@@ -1,0 +1,997 @@
+2026-12-18 20:06:13,162 [INFO] Activator:170 - 
+
+
+2026-12-18 20:06:13,172 [INFO] Activator:171 - !SESSION log4j initialized
+2026-12-18 20:07:45,525 [INFO] McuFinderGlobals:39 - Set McuFinder mode to 2 (CubeIDE integrated)
+2026-12-18 20:07:45,790 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236
+2026-12-18 20:07:45,799 [INFO] DbMcusXml:74 - Set database path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/mcu/
+2026-12-18 20:07:45,809 [INFO] DbBoardsPdsc:56 - Set plugin database path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/plugins/boardmanager/
+2026-12-18 20:07:45,809 [INFO] DbMcus:258 - Set plugin images path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/plugins/mcufinder/images/
+2026-12-18 20:07:45,809 [INFO] DbBoards:264 - Set plugin images path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/plugins/mcufinder/images/
+2026-12-18 20:07:45,809 [INFO] DbExamples:333 - Set plugin images path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/plugins/mcufinder/images/
+2026-12-18 20:07:45,849 [INFO] DbMcusAds:85 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:45,849 [INFO] DbMcusDocs:110 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:45,849 [INFO] DbMcusJson:65 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:45,859 [INFO] DbBoardsDocs:110 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:45,859 [INFO] DbBoardsJson:58 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:45,871 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-12-18 20:07:45,875 [INFO] DbExamplesSqlite:690 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,011 [INFO] RulesReader:52 - Compatibility file has been processed (237 Rules)
+2026-12-18 20:07:46,124 [INFO] MicroXplorer:622 - Detected Java Version = 11.0.9.1
+2026-12-18 20:07:46,124 [INFO] DbMcusXml:74 - Set database path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/mcu/
+2026-12-18 20:07:46,124 [INFO] DbBoardsPdsc:56 - Set plugin database path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/plugins/boardmanager/
+2026-12-18 20:07:46,124 [INFO] DbMcus:258 - Set plugin images path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/plugins/mcufinder/images/
+2026-12-18 20:07:46,128 [INFO] DbBoards:264 - Set plugin images path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/plugins/mcufinder/images/
+2026-12-18 20:07:46,128 [INFO] DbExamples:333 - Set plugin images path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/plugins/mcufinder/images/
+2026-12-18 20:07:46,128 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,128 [INFO] DbMcusAds:85 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,128 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,128 [INFO] DbMcusDocs:110 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,128 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,128 [INFO] DbMcusJson:65 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,128 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,128 [INFO] DbBoardsDocs:110 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,128 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,128 [INFO] DbBoardsJson:58 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,128 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,128 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,128 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-12-18 20:07:46,128 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,128 [INFO] DbExamplesSqlite:690 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,215 [INFO] MainPanel:204 - HeapMemory: 268435456
+2026-12-18 20:07:46,296 [INFO] DbMcusXml:74 - Set database path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/mcu/
+2026-12-18 20:07:46,296 [INFO] DbBoardsPdsc:56 - Set plugin database path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/plugins/boardmanager/
+2026-12-18 20:07:46,296 [INFO] DbMcus:258 - Set plugin images path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/plugins/mcufinder/images/
+2026-12-18 20:07:46,296 [INFO] DbBoards:264 - Set plugin images path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/plugins/mcufinder/images/
+2026-12-18 20:07:46,296 [INFO] DbExamples:333 - Set plugin images path to: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/plugins/mcufinder/images/
+2026-12-18 20:07:46,296 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,296 [INFO] DbMcusAds:85 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,296 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,296 [INFO] DbMcusDocs:110 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,296 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,296 [INFO] DbMcusJson:65 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,296 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,296 [INFO] DbBoardsDocs:110 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,296 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,296 [INFO] DbBoardsJson:58 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,296 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,296 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,296 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/cs/
+2026-12-18 20:07:46,296 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\redmi\.stmcufinder\plugins\mcufinder/ => C:\Users\redmi\.stmcufinder\plugins\mcufinder
+2026-12-18 20:07:46,296 [INFO] DbExamplesSqlite:690 - Set database path to: C:\Users\redmi\.stmcufinder\plugins\mcufinder//mcu/
+2026-12-18 20:07:46,328 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236
+2026-12-18 20:07:46,328 [INFO] PluginManage:178 - Search for loadable plugins [exclusion list=, ]
+2026-12-18 20:07:46,328 [INFO] PluginManage:292 - Check plugin analytics
+2026-12-18 20:07:46,542 [INFO] AnalyticsPlugin:233 - Accepted Software Licenses: 
+2026-12-18 20:07:46,551 [INFO] AnalyticsPlugin:235 - Accepted CMSIS Pack Licenses: 
+2026-12-18 20:07:46,551 [INFO] AnalyticsPlugin:237 - Accepted Firmware Licenses: 
+2026-12-18 20:07:46,551 [INFO] PluginManage:342 - Loaded plugin analytics (category:tool,tabindex:-1)
+2026-12-18 20:07:46,551 [INFO] PluginManage:292 - Check plugin clock
+2026-12-18 20:07:46,564 [INFO] PluginManage:342 - Loaded plugin clock (category:base,tabindex:2)
+2026-12-18 20:07:46,564 [INFO] PluginManage:292 - Check plugin ddr
+2026-12-18 20:07:46,564 [INFO] PluginManage:342 - Loaded plugin ddr (category:tool,tabindex:6)
+2026-12-18 20:07:46,571 [INFO] PluginManage:292 - Check plugin filemanager
+2026-12-18 20:07:46,714 [INFO] PluginManage:342 - Loaded plugin filemanager (category:base,tabindex:10)
+2026-12-18 20:07:46,714 [INFO] PluginManage:292 - Check plugin ipmanager
+2026-12-18 20:07:46,724 [INFO] PluginManage:342 - Loaded plugin ipmanager (category:base,tabindex:5)
+2026-12-18 20:07:46,724 [INFO] PluginManage:292 - Check plugin pinoutandconfiguration
+2026-12-18 20:07:46,734 [INFO] PluginManage:342 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2026-12-18 20:07:46,734 [INFO] PluginManage:292 - Check plugin pinoutconfig
+2026-12-18 20:07:46,775 [INFO] PluginManage:342 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2026-12-18 20:07:46,775 [INFO] PluginManage:292 - Check plugin power
+2026-12-18 20:07:46,786 [INFO] PluginManage:342 - Loaded plugin power (category:power,tabindex:4)
+2026-12-18 20:07:46,786 [INFO] PluginManage:292 - Check plugin projectmanager
+2026-12-18 20:07:46,813 [INFO] PluginManage:342 - Loaded plugin projectmanager (category:projectmanager,tabindex:3)
+2026-12-18 20:07:46,813 [INFO] PluginManage:292 - Check plugin thirdparty
+2026-12-18 20:07:46,954 [INFO] PluginManage:342 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2026-12-18 20:07:46,954 [INFO] PluginManage:292 - Check plugin tools
+2026-12-18 20:07:46,954 [WARN] IntegrityCheckThread:59 - waiting for thirdparty lock release [integrity check]
+2026-12-18 20:07:46,954 [INFO] IntegrityCheckThread:61 - entering critical section [integrity check]
+2026-12-18 20:07:46,954 [INFO] ThirdPartyUpdaterWithRetryManager:56 - Updater plugin not ready yet. [1/15]
+2026-12-18 20:07:46,957 [INFO] PluginManage:342 - Loaded plugin tools (category:base,tabindex:7)
+2026-12-18 20:07:46,957 [INFO] PluginManage:292 - Check plugin tutovideos
+2026-12-18 20:07:47,214 [INFO] PluginManage:342 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2026-12-18 20:07:47,214 [INFO] PluginManage:292 - Check plugin updater
+2026-12-18 20:07:47,230 [INFO] PluginManage:342 - Loaded plugin updater (category:base,tabindex:12)
+2026-12-18 20:07:47,231 [INFO] PluginManage:265 - PluginManage : Loaded plugins [13]
+2026-12-18 20:07:47,492 [INFO] PinOutPanel:1435 - setPackage(No Configuration,No Configuration)
+2026-12-18 20:07:47,601 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,601 [INFO] PluginManager:203 - loadIPPluginJar : add adc
+2026-12-18 20:07:47,601 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,601 [INFO] PluginManager:203 - loadIPPluginJar : add aes
+2026-12-18 20:07:47,611 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,611 [INFO] PluginManager:203 - loadIPPluginJar : add can
+2026-12-18 20:07:47,611 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,611 [INFO] PluginManager:203 - loadIPPluginJar : add comp
+2026-12-18 20:07:47,611 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,611 [INFO] PluginManager:203 - loadIPPluginJar : add cryp
+2026-12-18 20:07:47,622 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,622 [INFO] PluginManager:203 - loadIPPluginJar : add dfsdm
+2026-12-18 20:07:47,623 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,623 [INFO] PluginManager:203 - loadIPPluginJar : add dma
+2026-12-18 20:07:47,632 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,632 [INFO] PluginManager:203 - loadIPPluginJar : add fatfs
+2026-12-18 20:07:47,632 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,632 [INFO] PluginManager:203 - loadIPPluginJar : add fmc
+2026-12-18 20:07:47,642 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,642 [INFO] PluginManager:203 - loadIPPluginJar : add freertos
+2026-12-18 20:07:47,642 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,642 [INFO] PluginManager:203 - loadIPPluginJar : add genericplugin
+2026-12-18 20:07:47,652 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,652 [INFO] PluginManager:203 - loadIPPluginJar : add gfxmmu
+2026-12-18 20:07:47,652 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,652 [INFO] PluginManager:203 - loadIPPluginJar : add gic
+2026-12-18 20:07:47,662 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,662 [INFO] PluginManager:203 - loadIPPluginJar : add gpio
+2026-12-18 20:07:47,662 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,662 [INFO] PluginManager:203 - loadIPPluginJar : add gtzc
+2026-12-18 20:07:47,673 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,674 [INFO] PluginManager:203 - loadIPPluginJar : add hash
+2026-12-18 20:07:47,676 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,676 [INFO] PluginManager:203 - loadIPPluginJar : add i2c
+2026-12-18 20:07:47,676 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,676 [INFO] PluginManager:203 - loadIPPluginJar : add i2s
+2026-12-18 20:07:47,682 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,682 [INFO] PluginManager:203 - loadIPPluginJar : add ipddr
+2026-12-18 20:07:47,682 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,682 [INFO] PluginManager:203 - loadIPPluginJar : add lorawan
+2026-12-18 20:07:47,682 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,682 [INFO] PluginManager:203 - loadIPPluginJar : add ltdc
+2026-12-18 20:07:47,695 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,695 [INFO] PluginManager:203 - loadIPPluginJar : add mdma
+2026-12-18 20:07:47,701 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,701 [INFO] PluginManager:203 - loadIPPluginJar : add nvic
+2026-12-18 20:07:47,703 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,703 [INFO] PluginManager:203 - loadIPPluginJar : add opamp
+2026-12-18 20:07:47,703 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,703 [INFO] PluginManager:203 - loadIPPluginJar : add openamp
+2026-12-18 20:07:47,714 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,714 [INFO] PluginManager:203 - loadIPPluginJar : add pdm2pcm
+2026-12-18 20:07:47,723 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,723 [INFO] PluginManager:203 - loadIPPluginJar : add plateformsettings
+2026-12-18 20:07:47,723 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,723 [INFO] PluginManager:203 - loadIPPluginJar : add quadspi
+2026-12-18 20:07:47,734 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,734 [INFO] PluginManager:203 - loadIPPluginJar : add resmgrutility
+2026-12-18 20:07:47,736 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,736 [INFO] PluginManager:203 - loadIPPluginJar : add sai
+2026-12-18 20:07:47,736 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,736 [INFO] PluginManager:203 - loadIPPluginJar : add spi
+2026-12-18 20:07:47,743 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,743 [INFO] PluginManager:203 - loadIPPluginJar : add stm32_wpan
+2026-12-18 20:07:47,753 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,753 [INFO] PluginManager:203 - loadIPPluginJar : add tim
+2026-12-18 20:07:47,753 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,753 [INFO] PluginManager:203 - loadIPPluginJar : add touchsensing
+2026-12-18 20:07:47,753 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,763 [INFO] PluginManager:203 - loadIPPluginJar : add tracer_emb
+2026-12-18 20:07:47,763 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,763 [INFO] PluginManager:203 - loadIPPluginJar : add ts
+2026-12-18 20:07:47,763 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,763 [INFO] PluginManager:203 - loadIPPluginJar : add tsc
+2026-12-18 20:07:47,773 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,773 [INFO] PluginManager:203 - loadIPPluginJar : add ucpd
+2026-12-18 20:07:47,773 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:07:47,773 [INFO] PluginManager:203 - loadIPPluginJar : add usart
+2026-12-18 20:07:48,220 [FATAL] Updater:284 - Updater called before beeing initialized
+2026-12-18 20:07:48,402 [FATAL] Updater:284 - Updater called before beeing initialized
+2026-12-18 20:07:48,422 [INFO] DbMcusAds:132 - JSON generation date=Thu Sep 30 13:55:09 GMT+07:00 2021 (1632984909247)
+2026-12-18 20:07:48,422 [FATAL] Updater:284 - Updater called before beeing initialized
+2026-12-18 20:07:48,462 [WARN] DetailPanel:315 - Failed to get advertising image, set to default
+2026-12-18 20:07:48,742 [FATAL] Updater:284 - Updater called before beeing initialized
+2026-12-18 20:07:48,742 [FATAL] Updater:284 - Updater called before beeing initialized
+2026-12-18 20:07:48,742 [FATAL] Updater:284 - Updater called before beeing initialized
+2026-12-18 20:07:48,742 [WARN] DetailPanel:315 - Failed to get advertising image, set to default
+2026-12-18 20:07:48,742 [FATAL] Updater:284 - Updater called before beeing initialized
+2026-12-18 20:07:48,812 [FATAL] Updater:284 - Updater called before beeing initialized
+2026-12-18 20:07:48,822 [WARN] ThirdParty:796 - waiting for thirdparty lock release [close project]
+2026-12-18 20:07:49,957 [INFO] ThirdPartyUpdaterWithRetryManager:56 - Updater plugin not ready yet. [2/15]
+2026-12-18 20:07:52,966 [FATAL] Updater:284 - Updater called before beeing initialized
+2026-12-18 20:07:52,966 [ERROR] AbstractThirdPartyUpdaterManager:153 - class java.lang.Integer cannot be cast to class java.util.List (java.lang.Integer and java.util.List are in module java.base of loader 'bootstrap')
+2026-12-18 20:07:52,966 [INFO] ThirdParty:900 - Integrity check success = false
+2026-12-18 20:07:52,966 [INFO] IntegrityCheckThread:75 - exiting critical section [integrity check]
+2026-12-18 20:07:52,966 [INFO] IntegrityCheckThread:78 - End integrity checks thread
+2026-12-18 20:07:52,966 [INFO] ThirdParty:798 - entering critical section [close project]
+2026-12-18 20:07:52,966 [INFO] ThirdParty:809 - exiting critical section [close project]
+2026-12-18 20:07:52,966 [INFO] PinOutPanel:1435 - setPackage(No Configuration,No Configuration)
+2026-12-18 20:07:52,975 [FATAL] Updater:284 - Updater called before beeing initialized
+2026-12-18 20:07:52,985 [ERROR] Updater:1065 - MainUpdater not yet initialized. External WinMGr cannot be set.
+2026-12-18 20:07:52,985 [INFO] Updater:1002 - Updater Version found : 6.2.1
+2026-12-18 20:07:53,015 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236
+2026-12-18 20:07:53,085 [INFO] MainUpdater:479 - Copy updater definitions from MX database
+2026-12-18 20:07:54,649 [ERROR] ServerAccessManage:954 - Problem, Http access forbiden
+2026-12-18 20:07:58,909 [ERROR] ServerAccessManage:1004 - Warning during Server Connexion :  Unknown host www.ebuc23.com
+2026-12-18 20:07:58,918 [INFO] MainUpdater:2661 - connection check result : 22
+2026-12-18 20:07:58,918 [INFO] MainUpdater:255 - Updater Check For Update Now.
+2026-12-18 20:07:58,918 [INFO] MicroXplorer:472 - Change Database Version : DB.6.0.21
+2026-12-18 20:07:59,059 [INFO] CheckServerUpdateThread:102 - End of CheckServer Thread
+2026-12-18 20:07:59,791 [ERROR] ServerAccessManage:954 - Problem, Http access forbiden
+2026-12-18 20:07:59,801 [ERROR] ServerAccessManage:1004 - Warning during Server Connexion :  Unknown host www.ebuc23.com
+2026-12-18 20:07:59,801 [INFO] MainUpdater:2661 - connection check result : 22
+2026-12-18 20:08:08,684 [ERROR] ServerAccessManage:954 - Problem, Http access forbiden
+2026-12-18 20:08:08,684 [ERROR] ServerAccessManage:1004 - Warning during Server Connexion :  Unknown host www.ebuc23.com
+2026-12-18 20:08:08,684 [INFO] MainUpdater:2661 - connection check result : 22
+2026-12-18 20:08:12,449 [INFO] CrossSelectorPresenter:1330 - Cross Selector saved comparison directory: C:\Users\redmi\.stmcufinder\plugins\mcufinder\mcu\cs_comparisons_mx
+2026-12-18 20:08:12,459 [INFO] MultiScanPanel:200 - Auto-refresh data requested => check proxy status ongoing
+2026-12-18 20:08:12,469 [INFO] FinderPluginLoader:87 - Searching for filters in installed packs
+2026-12-18 20:08:12,469 [INFO] DbMcusXml:100 - Load MCU database from C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\/mcu/families.xml
+2026-12-18 20:08:13,574 [INFO] DbMcusJson:94 - JSON generation date=Mon Feb 08 20:35:07 GMT+07:00 2021 (1612791307)
+2026-12-18 20:08:14,405 [INFO] DbMcus:175 - Found 1906 MCUs (1866 are supported by CubeMX, 1866 are visible in CubeMX)
+2026-12-18 20:08:14,405 [INFO] ApiDb:242 - User favorites file not found: C:\Users\redmi/.stm32cubeide/favorites.mcus.txt
+2026-12-18 20:08:14,405 [INFO] DbMcus:187 - Set 0 / 0 favorites MCUs
+2026-12-18 20:08:15,106 [WARN] DetailPanel:315 - Failed to get advertising image, set to default
+2026-12-18 20:08:15,657 [INFO] ToolPreferences:109 - Table McuList, key=mcufinder_cubeide.mculist: column name not found=Commercial Part No
+2026-12-18 20:08:15,657 [INFO] ToolPreferences:109 - Table McuList, key=mcufinder_cubeide.mculist: column name not found=I/O
+2026-12-18 20:08:15,657 [INFO] ToolPreferences:109 - Table McuList, key=mcufinder_cubeide.mculist: column name not found=Frequency
+2026-12-18 20:08:15,717 [INFO] ToolPreferences:109 - Table McuList, key=mcufinder_cubeide.mculist: column name not found=Commercial Part No
+2026-12-18 20:08:15,717 [INFO] ToolPreferences:109 - Table McuList, key=mcufinder_cubeide.mculist: column name not found=I/O
+2026-12-18 20:08:15,717 [INFO] ToolPreferences:109 - Table McuList, key=mcufinder_cubeide.mculist: column name not found=Frequency
+2026-12-18 20:08:15,737 [INFO] DbBoardsPdsc:90 - Found 24 items
+2026-12-18 20:08:15,737 [INFO] DbBoardsPdsc:90 - Found 9 items
+2026-12-18 20:08:15,737 [INFO] DbBoardsPdsc:90 - Found 33 items
+2026-12-18 20:08:15,737 [INFO] DbBoardsPdsc:90 - Found 1 items
+2026-12-18 20:08:15,747 [INFO] DbBoardsPdsc:90 - Found 46 items
+2026-12-18 20:08:15,757 [INFO] DbBoardsPdsc:90 - Found 41 items
+2026-12-18 20:08:15,767 [INFO] DbBoardsPdsc:90 - Found 2 items
+2026-12-18 20:08:15,767 [INFO] DbBoardsPdsc:90 - Found 5 items
+2026-12-18 20:08:15,767 [WARN] DbBoardsPdsc:254 - Board NUCLEO-WB15CC: unknown feature type=, name=, username=Three user LEDs, n=1
+2026-12-18 20:08:15,767 [WARN] DbBoardsPdsc:254 - Board NUCLEO-WB15CC: unknown feature type=, name=, username=One reset and three user push-buttons, n=1
+2026-12-18 20:08:15,767 [WARN] DbBoardsPdsc:254 - Board NUCLEO-WB15CC: unknown feature type=, name=, username=Arduino Uno V3 expansion connector, n=1
+2026-12-18 20:08:15,767 [WARN] DbBoardsPdsc:254 - Board NUCLEO-WB15CC: unknown feature type=, name=, username=ST morpho extension pin headers for full access to all STM32WB I/Os, n=1
+2026-12-18 20:08:15,767 [WARN] DbBoardsPdsc:254 - Board NUCLEO-WB15CC: unknown feature type=, name=, username=Integrated PCB antenna and SMA connector footprint, n=1
+2026-12-18 20:08:15,767 [WARN] DbBoardsPdsc:254 - Board NUCLEO-WB15CC: unknown feature type=, name=, username=Flexible power-supply options: ST-LINK, USB VBUS, or external sources, n=1
+2026-12-18 20:08:15,767 [WARN] DbBoardsPdsc:254 - Board NUCLEO-WB15CC: unknown feature type=, name=, username=On-board footprint to mount a CR2032 battery socket, n=1
+2026-12-18 20:08:15,767 [WARN] DbBoardsPdsc:254 - Board NUCLEO-WB15CC: unknown feature type=, name=, username=On-board ST-LINK/V2-1 debugger/programmer with USB re-enumeration capability: mass storage, Virtual COM port, and debug port, n=1
+2026-12-18 20:08:15,767 [WARN] DbBoardsPdsc:254 - Board NUCLEO-WB15CC: unknown feature type=, name=, username=Comprehensive free software libraries and examples available with the STM32CubeWB MCU Package, n=1
+2026-12-18 20:08:15,767 [WARN] DbBoardsPdsc:254 - Board NUCLEO-WB15CC: unknown feature type=, name=, username=Support of a wide choice of Integrated Development Environments (IDEs) including IAR Embedded Workbench, MDK-ARM, STM32CubeIDE, and Mbed Studio, n=1
+2026-12-18 20:08:15,787 [WARN] DbBoardsPdsc:254 - Board STM32H7B3I-DK: unknown feature type=Audio, name=, username=Audio stereo codec with Headphone Amp (CS42L51-CNZ), n=1
+2026-12-18 20:08:15,787 [WARN] DbBoardsPdsc:254 - Board STM32H735G-DK: unknown feature type=Audio, name=, username=Audio stereo codec with Headphone Amp (WM8994ECS/R), n=1
+2026-12-18 20:08:15,787 [WARN] DbBoardsPdsc:254 - Board STM32WB5MM-DK: unknown feature type=, name=, username=Time-of-Flight and gesture-detection sensor, n=1
+2026-12-18 20:08:15,787 [WARN] DbBoardsPdsc:254 - Board STM32WB5MM-DK: unknown feature type=, name=, username=3 push-buttons (2 users and 1 reset) and 1 touch key button, n=1
+2026-12-18 20:08:15,787 [WARN] DbBoardsPdsc:254 - Board STM32WB5MM-DK: unknown feature type=, name=, username=Flexible power-supply options: ST-LINK/V2-1 USB connector, 5 V delivered by ARDUINO?® or external connector, USB charger, or USB power, n=1
+2026-12-18 20:08:15,787 [WARN] DbBoardsPdsc:254 - Board STM32WB5MM-DK: unknown feature type=, name=, username=On-board ST-LINK/V2-1 debugger/programmer with USB re-enumeration capability: Virtual COM port and debug port, n=1
+2026-12-18 20:08:15,787 [WARN] DbBoardsPdsc:254 - Board STM32WB5MM-DK: unknown feature type=, name=, username=Comprehensive free software libraries and examples available with the STM32CubeWB MCU Package, n=1
+2026-12-18 20:08:15,787 [WARN] DbBoardsPdsc:254 - Board STM32WB5MM-DK: unknown feature type=, name=, username=Support of a wide choice of Integrated Development Environments (IDEs) including IAR Embedded Workbench?®, MDK-ARM, and STM32CubeIDE, n=1
+2026-12-18 20:08:15,787 [WARN] DbBoardsPdsc:254 - Board STM32H7B3I-EVAL: unknown feature type=Audio, name=, username=Multi-Channel Audio Codec (CS42L51-CNZ), n=1
+2026-12-18 20:08:15,787 [WARN] DbBoardsPdsc:254 - Board STM32H7B3I-EVAL: unknown feature type=Meter, name=, username=Power-metering and Temperature-monitoring with sigma-delta modulators, n=1
+2026-12-18 20:08:15,787 [WARN] DbBoardsPdsc:254 - Board STM32H7B3I-EVAL: unknown feature type=Motor, name=, username=Motor Control, n=1
+2026-12-18 20:08:15,827 [INFO] DbBoardsJson:87 - JSON generation date=Thu Feb 04 23:53:45 GMT+07:00 2021 (1612457625)
+2026-12-18 20:08:15,837 [INFO] DbBoards:117 - Found 161 boards (158 are supported by CubeMX)
+2026-12-18 20:08:15,857 [INFO] DbBoardsDocs:143 - JSON generation date=Mon Feb 08 20:35:07 GMT+07:00 2021 (1612791307)
+2026-12-18 20:08:15,897 [INFO] DbBoardsDocs:79 - Found 193 boards documents
+2026-12-18 20:08:15,897 [WARN] DbBoards:127 - board B-L462E-CELL1 has no document id list !
+2026-12-18 20:08:15,897 [WARN] DbBoards:127 - board B-L475E-IOT01A2 has no document id list !
+2026-12-18 20:08:15,897 [WARN] DbBoards:127 - board NUCLEO-G0B1RE has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board NUCLEO-H743ZI2 has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board NUCLEO-L4A6ZG has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board NUCLEO-WB15CC has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board NUCLEO-WB55RG has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board NUCLEO-WL55JC2 has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board P-NUCLEO-WB55-Nucleo has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board P-NUCLEO-WB55-USBDongle has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STEVAL-BFA001V1B has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STEVAL-BFA001V2B has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STEVAL-IDP005V1 has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STEVAL-IDP005V2 has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STEVAL-MKSBOX1V1 has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STEVAL-STWINKT1 has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STEVAL-STWINKT1B has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STM32F401C-DISCO has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STM32F769I-DISC1 has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STM32G0C1E-EV has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STM32G474E-EVAL1 has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STM32H743I-EVAL2 has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STM32H747I-DISC1 has no document id list !
+2026-12-18 20:08:15,907 [WARN] DbBoards:127 - board STM32H753I-EVAL2 has no document id list !
+2026-12-18 20:08:15,917 [WARN] DbBoards:127 - board STM32L-DISCOVERY has no document id list !
+2026-12-18 20:08:15,917 [WARN] DbBoards:127 - board STM32MP157A-DK1 has no document id list !
+2026-12-18 20:08:15,917 [WARN] DbBoards:127 - board STM32MP157F-DK2 has no document id list !
+2026-12-18 20:08:15,917 [WARN] DbBoards:127 - board STM32MP157F-EV1 has no document id list !
+2026-12-18 20:08:15,917 [WARN] DbBoards:127 - board STM32WB5MM-DK has no document id list !
+2026-12-18 20:08:18,099 [INFO] ApiDb:242 - User favorites file not found: C:\Users\redmi/.stm32cubeide/favorites.boards.txt
+2026-12-18 20:08:18,099 [INFO] DbBoards:206 - Set 0 / 0 favorites Boards
+2026-12-18 20:08:18,670 [INFO] ToolPreferences:109 - Table McuList, key=mcufinder_cubeide.mculist: column name not found=Commercial Part No
+2026-12-18 20:08:18,670 [INFO] ToolPreferences:109 - Table McuList, key=mcufinder_cubeide.mculist: column name not found=I/O
+2026-12-18 20:08:18,670 [INFO] ToolPreferences:109 - Table McuList, key=mcufinder_cubeide.mculist: column name not found=Frequency
+2026-12-18 20:08:35,066 [INFO] DbMcusDocs:143 - JSON generation date=Mon Feb 08 20:35:07 GMT+07:00 2021 (1612791307)
+2026-12-18 20:08:35,536 [INFO] DbMcusDocs:79 - Found 617 MCUs documents
+2026-12-18 20:09:01,870 [ERROR] ServerAccessManage:954 - Problem, Http access forbiden
+2026-12-18 20:09:01,880 [ERROR] ServerAccessManage:1004 - Warning during Server Connexion :  Unknown host www.ebuc23.com
+2026-12-18 20:09:01,880 [INFO] MainUpdater:2661 - connection check result : 22
+2026-12-18 20:09:01,960 [ERROR] ServerAccessManage:954 - Problem, Http access forbiden
+2026-12-18 20:09:01,960 [ERROR] ServerAccessManage:1004 - Warning during Server Connexion :  Unknown host www.ebuc23.com
+2026-12-18 20:09:01,960 [INFO] MainUpdater:2661 - connection check result : 22
+2026-12-18 20:09:06,156 [ERROR] ServerAccessManage:954 - Problem, Http access forbiden
+2026-12-18 20:09:06,161 [ERROR] ServerAccessManage:1004 - Warning during Server Connexion :  Unknown host www.ebuc23.com
+2026-12-18 20:09:06,164 [INFO] MainUpdater:2661 - connection check result : 22
+2026-12-18 20:09:08,013 [INFO] MicroXplorer:442 - Change Database Path : 
+2026-12-18 20:09:08,013 [INFO] MicroXplorer:472 - Change Database Version : DB.6.0.21
+2026-12-18 20:09:08,013 [WARN] ThirdParty:796 - waiting for thirdparty lock release [close project]
+2026-12-18 20:09:08,013 [INFO] ThirdParty:798 - entering critical section [close project]
+2026-12-18 20:09:08,013 [INFO] ThirdParty:809 - exiting critical section [close project]
+2026-12-18 20:09:08,023 [INFO] PinOutPanel:1435 - setPackage(No Configuration,No Configuration)
+2026-12-18 20:09:08,023 [INFO] UtilMem:74 - Begin LoadConfig() Used Memory: 320002600 Bytes (611319808)
+2026-12-18 20:09:08,023 [INFO] MicroXplorer:442 - Change Database Path : 
+2026-12-18 20:09:08,023 [INFO] MicroXplorer:472 - Change Database Version : DB.6.0.21
+2026-12-18 20:09:08,023 [INFO] OpenFileManager:303 - Change cursor
+2026-12-18 20:09:08,053 [WARN] IntegrityCheckThread:59 - waiting for thirdparty lock release [integrity check]
+2026-12-18 20:09:08,053 [INFO] IntegrityCheckThread:61 - entering critical section [integrity check]
+2026-12-18 20:09:08,213 [ERROR] Engine:519 - C:\Users\redmi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-SMARTAG2.1.2.0.pdsc: PDSC version is not supported
+2026-12-18 20:09:08,253 [WARN] PackLoader:226 - Cannot read IP mode file for STMicroelectronics.FP-ATR-SIGFOX1.3.2.0
+2026-12-18 20:09:08,263 [INFO] ThirdParty:900 - Integrity check success = true
+2026-12-18 20:09:08,263 [INFO] IntegrityCheckThread:75 - exiting critical section [integrity check]
+2026-12-18 20:09:08,263 [INFO] IntegrityCheckThread:78 - End integrity checks thread
+2026-12-18 20:09:20,492 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) Unable to find key (Mcu.ThirdPartyNb) in loaded IOC file
+2026-12-18 20:09:20,492 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) Unable to find key (Mcu.ContextNb) in loaded IOC file
+2026-12-18 20:09:20,492 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) Unable to find key (Mcu.PinsNb) in loaded IOC file
+2026-12-18 20:09:20,492 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) Unable to find key (Mcu.IPNb) in loaded IOC file
+2026-12-18 20:09:20,652 [INFO] RtosManager:470 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS_M7
+2026-12-18 20:09:20,652 [INFO] RtosManager:470 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS_M7
+2026-12-18 20:09:20,652 [INFO] RtosManager:470 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS_M7
+2026-12-18 20:09:20,652 [INFO] RtosManager:470 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS_M7
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:182 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,652 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,662 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,662 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,662 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,662 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,662 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,662 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,662 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,662 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [INFO] RtosManager:470 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS_M4
+2026-12-18 20:09:20,672 [INFO] RtosManager:470 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS_M4
+2026-12-18 20:09:20,672 [INFO] RtosManager:470 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS_M4
+2026-12-18 20:09:20,672 [INFO] RtosManager:470 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS_M4
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:182 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,672 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-18 20:09:20,902 [INFO] UtilMem:74 - End LoadConfig() Used Memory: 511826736 Bytes (611319808)
+2026-12-18 20:09:20,902 [WARN] ThirdParty:762 - waiting for thirdparty lock release [change project]
+2026-12-18 20:09:20,902 [INFO] ThirdParty:764 - entering critical section [change project]
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2026-12-18 20:09:20,902 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2026-12-18 20:09:20,902 [INFO] ThirdParty:770 - exiting critical section [change project]
+2026-12-18 20:09:22,053 [INFO] PinOutPanel:1435 - setPackage(No Configuration,No Configuration)
+2026-12-18 20:09:22,053 [INFO] PinOutPanel:1435 - setPackage(STM32H747XIHx,TFBGA240)
+2026-12-18 20:09:23,563 [INFO] UtilMem:74 - Before build in PCC Used Memory: 524927488 Bytes (611319808)
+2026-12-18 20:09:24,149 [INFO] SharedServices:72 - Folder for power plug-in: C:/Users/redmi/.stm32cubemx/plugins/power
+2026-12-18 20:09:24,189 [INFO] SharedServices:72 - Folder for power plug-in: C:/Users/redmi/.stm32cubemx/plugins/power
+2026-12-18 20:09:24,339 [INFO] SharedServices:72 - Folder for power plug-in: C:/Users/redmi/.stm32cubemx/plugins/power
+2026-12-18 20:09:24,359 [INFO] SharedServices:72 - Folder for power plug-in: C:/Users/redmi/.stm32cubemx/plugins/power
+2026-12-18 20:09:24,569 [INFO] UtilMem:74 - After build in PCC Used Memory: 437394312 Bytes (611319808)
+2026-12-18 20:09:24,599 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,599 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,599 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,599 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,609 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,619 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,629 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,639 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,639 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,639 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,639 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,639 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,639 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,639 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,639 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,639 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,639 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,639 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,639 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,649 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,649 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,649 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,649 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,649 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,649 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,649 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,649 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,649 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,649 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,649 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,659 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,659 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,659 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,659 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,659 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,659 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,659 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,659 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,659 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,669 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,669 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,669 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,669 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,669 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,669 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,679 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,679 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,679 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,679 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,679 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-18 20:09:24,729 [INFO] ApiDbMcu:458 - Load IP Config File for PDM2PCM
+2026-12-18 20:09:24,729 [INFO] ApiDbMcu:458 - Load IP Config File for PDM2PCM
+2026-12-18 20:09:24,759 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] toolchainItems.length=====1
+2026-12-18 20:09:24,849 [INFO] OpenFileManager:323 - Restore cursor
+2026-12-18 20:09:25,530 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 511573680 Bytes (611319808)
+2026-12-18 20:10:05,497 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 407238944 Bytes (611319808)
+2026-12-18 20:10:05,988 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: RCC
+2026-12-18 20:10:05,998 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: SYS
+2026-12-18 20:10:05,998 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: NVIC2
+2026-12-18 20:10:05,998 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: SYS_M4
+2026-12-18 20:10:05,998 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: NVIC1
+2026-12-18 20:10:05,998 [INFO] CodeGenerator:641 - code generatio: config db path: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\
+2026-12-18 20:10:06,679 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\MXTmpFiles\license.tmp_save
+2026-12-18 20:10:07,149 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\MXTmpFiles\license.tmp
+2026-12-18 20:10:07,350 [WARN] IPConfigManager:77 - WARNING: Missing Config File for NVIC1 ip!!
+2026-12-18 20:10:07,390 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] Command line
+2026-12-18 20:10:07,400 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\cortex.tmp_save
+2026-12-18 20:10:07,510 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\cortex.tmp
+2026-12-18 20:10:07,540 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\stm32h7xx_it.c_save
+2026-12-18 20:10:07,720 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\stm32h7xx_it.c
+2026-12-18 20:10:07,720 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\stm32h7xx_it.h_save
+2026-12-18 20:10:07,850 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\stm32h7xx_it.h
+2026-12-18 20:10:07,990 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\stm32h7xx_hal_msp.c_save
+2026-12-18 20:10:08,140 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\stm32h7xx_hal_msp.c
+2026-12-18 20:10:08,150 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\system.tmp_save
+2026-12-18 20:10:08,230 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\system.tmp
+2026-12-18 20:10:08,240 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\stm32h7xx_hal_conf.h_save
+2026-12-18 20:10:08,360 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\stm32h7xx_hal_conf.h
+2026-12-18 20:10:08,501 [WARN] IPConfigManager:2976 - IP not found : NVIC
+2026-12-18 20:10:08,511 [WARN] CodeGenerator:3191 - IP not found : null
+2026-12-18 20:10:08,511 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\main.h_save
+2026-12-18 20:10:08,631 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\main.h
+2026-12-18 20:10:08,641 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\main.c_save
+2026-12-18 20:10:08,841 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\main.c
+2026-12-18 20:10:09,581 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\MXTmpFiles\license.tmp_save
+2026-12-18 20:10:09,681 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\MXTmpFiles\license.tmp
+2026-12-18 20:10:09,701 [WARN] IPConfigManager:77 - WARNING: Missing Config File for NVIC2 ip!!
+2026-12-18 20:10:09,721 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] Command line
+2026-12-18 20:10:09,721 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\MXTmpFiles\cortex.tmp_save
+2026-12-18 20:10:09,801 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\MXTmpFiles\cortex.tmp
+2026-12-18 20:10:09,831 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\stm32h7xx_it.c_save
+2026-12-18 20:10:09,931 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\stm32h7xx_it.c
+2026-12-18 20:10:09,931 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\stm32h7xx_it.h_save
+2026-12-18 20:10:10,031 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\stm32h7xx_it.h
+2026-12-18 20:10:10,071 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\stm32h7xx_hal_msp.c_save
+2026-12-18 20:10:10,191 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\stm32h7xx_hal_msp.c
+2026-12-18 20:10:10,201 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\MXTmpFiles\system.tmp_save
+2026-12-18 20:10:10,261 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\MXTmpFiles\system.tmp
+2026-12-18 20:10:10,271 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\stm32h7xx_hal_conf.h_save
+2026-12-18 20:10:10,411 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\stm32h7xx_hal_conf.h
+2026-12-18 20:10:10,451 [WARN] IPConfigManager:2976 - IP not found : NVIC
+2026-12-18 20:10:10,451 [WARN] CodeGenerator:3191 - IP not found : null
+2026-12-18 20:10:10,461 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\main.h_save
+2026-12-18 20:10:10,551 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\main.h
+2026-12-18 20:10:10,551 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\main.c_save
+2026-12-18 20:10:10,682 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\main.c
+2026-12-18 20:10:21,138 [INFO] ApiDb:276 - Save user favorites file C:\Users\redmi/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2026-12-18 20:10:21,138 [INFO] ApiDb:280 - User favorites MCUs=[]
+2026-12-18 20:10:32,009 [INFO] CheckServerUpdateThread:102 - End of CheckServer Thread
+2026-12-18 20:51:32,393 [INFO] CheckServerUpdateThread:102 - End of CheckServer Thread
+2026-12-18 20:57:45,291 [INFO] FileExtend:225 - Unzip File : STM32CUBE_FW_H7_V190.zip
+2026-12-18 20:57:45,291 [INFO] FileExtend:240 - Standard Zip Deflate
+2026-12-18 20:59:23,143 [INFO] LoadLocalFilesThread:262 - End of Local Load Thread
+2026-12-18 20:59:23,154 [INFO] LoadServerUpdatesThread:329 - End of LoadServerUpdate Thread
+2026-12-18 20:59:23,440 [INFO] CheckServerUpdateThread:102 - End of CheckServer Thread
+2026-12-18 21:02:44,601 [WARN] MainPanel:236 - <html><b><center>Warning: This peripheral has no parameters to be configured<br></b></html>
+2026-12-18 21:08:45,566 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 431568672 Bytes (797966336)
+2026-12-18 21:08:50,375 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 330129040 Bytes (797966336)
+2026-12-18 21:08:50,975 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: RCC
+2026-12-18 21:08:50,975 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: SDMMC
+2026-12-18 21:08:50,975 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: SYS
+2026-12-18 21:08:50,975 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: NVIC2
+2026-12-18 21:08:50,975 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: DEBUG
+2026-12-18 21:08:50,975 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: GPIO
+2026-12-18 21:08:50,975 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: SYS_M4
+2026-12-18 21:08:50,975 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: NVIC1
+2026-12-18 21:08:50,985 [INFO] CodeGenerator:641 - code generatio: config db path: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\
+2026-12-18 21:08:51,485 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\MXTmpFiles\license.tmp_save
+2026-12-18 21:08:51,656 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\MXTmpFiles\license.tmp
+2026-12-18 21:08:51,756 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\gpio.tmp_save
+2026-12-18 21:08:51,876 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\gpio.tmp
+2026-12-18 21:08:51,936 [WARN] IPConfigManager:77 - WARNING: Missing Config File for DEBUG ip!!
+2026-12-18 21:08:52,156 [WARN] IPConfigManager:77 - WARNING: Missing Config File for NVIC1 ip!!
+2026-12-18 21:08:52,416 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] Command line
+2026-12-18 21:08:52,427 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\cortex.tmp_save
+2026-12-18 21:08:52,536 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\cortex.tmp
+2026-12-18 21:08:52,536 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] Command line
+2026-12-18 21:08:52,586 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\stm32h7xx_it.c_save
+2026-12-18 21:08:52,726 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\stm32h7xx_it.c
+2026-12-18 21:08:52,726 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\stm32h7xx_it.h_save
+2026-12-18 21:08:52,836 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\stm32h7xx_it.h
+2026-12-18 21:08:52,967 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\stm32h7xx_hal_msp.c_save
+2026-12-18 21:08:53,167 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\stm32h7xx_hal_msp.c
+2026-12-18 21:08:53,177 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\system.tmp_save
+2026-12-18 21:08:53,267 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\system.tmp
+2026-12-18 21:08:53,287 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\stm32h7xx_hal_conf.h_save
+2026-12-18 21:08:53,417 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\stm32h7xx_hal_conf.h
+2026-12-18 21:08:53,517 [WARN] IPConfigManager:2976 - IP not found : NVIC
+2026-12-18 21:08:53,517 [WARN] CodeGenerator:3191 - IP not found : null
+2026-12-18 21:08:53,527 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\main.h_save
+2026-12-18 21:08:53,637 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\main.h
+2026-12-18 21:08:53,637 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\main.c_save
+2026-12-18 21:08:53,797 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\main.c
+2026-12-18 21:08:54,447 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\MXTmpFiles\license.tmp_save
+2026-12-18 21:08:54,537 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\MXTmpFiles\license.tmp
+2026-12-18 21:08:54,557 [WARN] IPConfigManager:77 - WARNING: Missing Config File for DEBUG ip!!
+2026-12-18 21:08:54,577 [WARN] IPConfigManager:77 - WARNING: Missing Config File for NVIC2 ip!!
+2026-12-18 21:08:54,607 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] Command line
+2026-12-18 21:08:54,607 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\MXTmpFiles\cortex.tmp_save
+2026-12-18 21:08:54,687 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\MXTmpFiles\cortex.tmp
+2026-12-18 21:08:54,727 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\stm32h7xx_it.c_save
+2026-12-18 21:08:54,817 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\stm32h7xx_it.c
+2026-12-18 21:08:54,817 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\stm32h7xx_it.h_save
+2026-12-18 21:08:54,898 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\stm32h7xx_it.h
+2026-12-18 21:08:54,958 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\stm32h7xx_hal_msp.c_save
+2026-12-18 21:08:55,117 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\stm32h7xx_hal_msp.c
+2026-12-18 21:08:55,117 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\MXTmpFiles\system.tmp_save
+2026-12-18 21:08:55,197 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\MXTmpFiles\system.tmp
+2026-12-18 21:08:55,207 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\stm32h7xx_hal_conf.h_save
+2026-12-18 21:08:55,348 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\stm32h7xx_hal_conf.h
+2026-12-18 21:08:55,388 [WARN] IPConfigManager:2976 - IP not found : NVIC
+2026-12-18 21:08:55,388 [WARN] CodeGenerator:3191 - IP not found : null
+2026-12-18 21:08:55,398 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\main.h_save
+2026-12-18 21:08:55,488 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\main.h
+2026-12-18 21:08:55,498 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\main.c_save
+2026-12-18 21:08:55,618 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\main.c
+2026-12-18 21:08:57,148 [INFO] ProjectBuilder:2460 - Time for Copy HAL[1] : 160mS.
+2026-12-18 21:08:57,158 [INFO] ProjectBuilder:3418 - Project Generator version: 3.13.0-B3
+2026-12-18 21:08:57,728 [INFO] ConfigFileManager:1242 - The Die is : DIE450
+2026-12-18 21:09:09,836 [INFO] ProjectBuilder:3584 - Time for Generating toolchain IDE Files: 12678mS.
+2026-12-18 21:09:09,846 [INFO] ProjectBuilder:2339 - Time for Copy CMSIS : 0mS.
+2026-12-18 21:09:09,846 [INFO] ProjectBuilder:2339 - Time for Copy CMSIS : 0mS.
+2026-12-18 21:10:13,623 [INFO] ApiDbMcu:458 - Load IP Config File for FATFS
+2026-12-18 21:10:26,210 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 523999784 Bytes (958398464)
+2026-12-18 21:10:26,470 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 549713720 Bytes (958398464)
+2026-12-18 21:10:27,091 [INFO] ProjectBuilder:1939 - IP not ready for code generation: FATFS_M7
+2026-12-18 21:10:30,061 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: RCC
+2026-12-18 21:10:30,061 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: SDMMC
+2026-12-18 21:10:30,061 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: SYS
+2026-12-18 21:10:30,061 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: FATFS
+2026-12-18 21:10:30,061 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: NVIC2
+2026-12-18 21:10:30,061 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: DEBUG
+2026-12-18 21:10:30,061 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: GPIO
+2026-12-18 21:10:30,061 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: SYS_M4
+2026-12-18 21:10:30,061 [INFO] BlockDiagram:2735 - set Specific Code input for plugin: NVIC1
+2026-12-18 21:10:30,061 [INFO] CodeGenerator:641 - code generatio: config db path: C:\ST\STM32CubeIDE_1.6.1\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.2.1.202103241236\\db\
+2026-12-18 21:10:30,728 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\MXTmpFiles\license.tmp_save
+2026-12-18 21:10:30,959 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\MXTmpFiles\license.tmp
+2026-12-18 21:10:31,041 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\gpio.tmp_save
+2026-12-18 21:10:31,131 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\gpio.tmp
+2026-12-18 21:10:31,201 [WARN] IPConfigManager:77 - WARNING: Missing Config File for DEBUG ip!!
+2026-12-18 21:10:31,411 [WARN] IPConfigManager:77 - WARNING: Missing Config File for NVIC1 ip!!
+2026-12-18 21:10:31,621 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] Command line
+2026-12-18 21:10:31,631 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\cortex.tmp_save
+2026-12-18 21:10:31,763 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\cortex.tmp
+2026-12-18 21:10:31,763 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] Command line
+2026-12-18 21:10:31,783 [INFO] Middleware:1263 - No code input for Bsp Dependency
+2026-12-18 21:10:31,800 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\fatfs_HalInit.tmp_save
+2026-12-18 21:10:31,894 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\fatfs_HalInit.tmp
+2026-12-18 21:10:31,898 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\fatfs_vars.tmp_save
+2026-12-18 21:10:32,012 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\fatfs_vars.tmp
+2026-12-18 21:10:32,017 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\fatfs_ext_vars.tmp_save
+2026-12-18 21:10:32,140 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\fatfs_ext_vars.tmp
+2026-12-18 21:10:32,151 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\fatfs_inc.tmp_save
+2026-12-18 21:10:32,233 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\fatfs_inc.tmp
+2026-12-18 21:10:32,243 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\Target\ffconf.h_save
+2026-12-18 21:10:32,393 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\Target\ffconf.h
+2026-12-18 21:10:32,405 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\Target\bsp_driver_sd.c_save
+2026-12-18 21:10:32,523 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\Target\bsp_driver_sd.c
+2026-12-18 21:10:32,523 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\Target\bsp_driver_sd.h_save
+2026-12-18 21:10:32,633 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\Target\bsp_driver_sd.h
+2026-12-18 21:10:32,633 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\Target\sd_diskio.h_save
+2026-12-18 21:10:32,733 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\Target\sd_diskio.h
+2026-12-18 21:10:32,753 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\Target\sd_diskio.c_save
+2026-12-18 21:10:32,863 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\Target\sd_diskio.c
+2026-12-18 21:10:32,863 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\App\fatfs.c_save
+2026-12-18 21:10:32,963 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\App\fatfs.c
+2026-12-18 21:10:32,983 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\App\fatfs.h_save
+2026-12-18 21:10:33,087 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\FATFS\App\fatfs.h
+2026-12-18 21:10:33,087 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] Command line
+2026-12-18 21:10:33,162 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\stm32h7xx_it.c_save
+2026-12-18 21:10:33,299 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\stm32h7xx_it.c
+2026-12-18 21:10:33,310 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\stm32h7xx_it.h_save
+2026-12-18 21:10:33,420 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\stm32h7xx_it.h
+2026-12-18 21:10:33,570 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\stm32h7xx_hal_msp.c_save
+2026-12-18 21:10:33,729 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\stm32h7xx_hal_msp.c
+2026-12-18 21:10:33,740 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\system.tmp_save
+2026-12-18 21:10:33,810 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\MXTmpFiles\system.tmp
+2026-12-18 21:10:33,830 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\stm32h7xx_hal_conf.h_save
+2026-12-18 21:10:33,972 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\stm32h7xx_hal_conf.h
+2026-12-18 21:10:34,113 [WARN] IPConfigManager:2976 - IP not found : NVIC
+2026-12-18 21:10:34,113 [WARN] CodeGenerator:3191 - IP not found : null
+2026-12-18 21:10:34,145 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\main.h_save
+2026-12-18 21:10:34,267 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Inc\main.h
+2026-12-18 21:10:34,287 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\main.c_save
+2026-12-18 21:10:34,448 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM7\Core\Src\main.c
+2026-12-18 21:10:35,028 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\MXTmpFiles\license.tmp_save
+2026-12-18 21:10:35,169 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\MXTmpFiles\license.tmp
+2026-12-18 21:10:35,189 [WARN] IPConfigManager:77 - WARNING: Missing Config File for DEBUG ip!!
+2026-12-18 21:10:35,259 [WARN] IPConfigManager:77 - WARNING: Missing Config File for NVIC2 ip!!
+2026-12-18 21:10:35,280 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] Command line
+2026-12-18 21:10:35,290 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\MXTmpFiles\cortex.tmp_save
+2026-12-18 21:10:35,360 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\MXTmpFiles\cortex.tmp
+2026-12-18 21:10:35,412 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\stm32h7xx_it.c_save
+2026-12-18 21:10:35,522 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\stm32h7xx_it.c
+2026-12-18 21:10:35,525 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\stm32h7xx_it.h_save
+2026-12-18 21:10:35,603 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\stm32h7xx_it.h
+2026-12-18 21:10:35,683 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\stm32h7xx_hal_msp.c_save
+2026-12-18 21:10:35,836 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\stm32h7xx_hal_msp.c
+2026-12-18 21:10:35,842 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\MXTmpFiles\system.tmp_save
+2026-12-18 21:10:35,908 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\MXTmpFiles\system.tmp
+2026-12-18 21:10:35,929 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\stm32h7xx_hal_conf.h_save
+2026-12-18 21:10:36,060 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\stm32h7xx_hal_conf.h
+2026-12-18 21:10:36,110 [WARN] IPConfigManager:2976 - IP not found : NVIC
+2026-12-18 21:10:36,110 [WARN] CodeGenerator:3191 - IP not found : null
+2026-12-18 21:10:36,135 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\main.h_save
+2026-12-18 21:10:36,242 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Inc\main.h
+2026-12-18 21:10:36,261 [INFO] CodeEngine:229 - oldGeneratedFile, C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\main.c_save
+2026-12-18 21:10:36,405 [INFO] CodeEngine:247 - Generated code: C:\Users\redmi\Cube6.1\workspace 6.1\lab3_6.1\CM4\Core\Src\main.c
+2026-12-18 21:10:37,891 [INFO] ProjectBuilder:2460 - Time for Copy HAL[1] : 204mS.
+2026-12-18 21:10:37,902 [INFO] ProjectBuilder:3418 - Project Generator version: 3.13.0-B3
+2026-12-18 21:10:38,436 [INFO] ConfigFileManager:1242 - The Die is : DIE450
+2026-12-18 21:10:45,821 [INFO] ProjectBuilder:3584 - Time for Generating toolchain IDE Files: 7919mS.
+2026-12-18 21:10:45,821 [INFO] ProjectBuilder:2339 - Time for Copy CMSIS : 0mS.
+2026-12-18 21:10:45,821 [INFO] ProjectBuilder:2339 - Time for Copy CMSIS : 0mS.
+2026-12-24 15:14:01,167 [ERROR] ServerAccessManage:954 - Problem, Http access forbiden
+2026-12-24 15:14:01,381 [ERROR] ServerAccessManage:1004 - Warning during Server Connexion :  Unknown host www.ebuc23.com
+2026-12-24 15:14:01,381 [INFO] MainUpdater:2661 - connection check result : 22
+2026-12-24 15:14:01,459 [ERROR] ServerAccessManage:954 - Problem, Http access forbiden
+2026-12-24 15:14:01,459 [ERROR] ServerAccessManage:1004 - Warning during Server Connexion :  Unknown host www.ebuc23.com
+2026-12-24 15:14:01,465 [INFO] MainUpdater:2661 - connection check result : 22
+2026-12-24 15:14:07,806 [ERROR] ServerAccessManage:954 - Problem, Http access forbiden
+2026-12-24 15:14:07,806 [ERROR] ServerAccessManage:1004 - Warning during Server Connexion :  Unknown host www.ebuc23.com
+2026-12-24 15:14:07,806 [INFO] MainUpdater:2661 - connection check result : 22
+2026-12-24 15:14:09,148 [INFO] MicroXplorer:442 - Change Database Path : 
+2026-12-24 15:14:09,148 [INFO] MicroXplorer:472 - Change Database Version : DB.6.0.21
+2026-12-24 15:14:09,148 [WARN] ThirdParty:796 - waiting for thirdparty lock release [close project]
+2026-12-24 15:14:09,148 [INFO] ThirdParty:798 - entering critical section [close project]
+2026-12-24 15:14:09,148 [INFO] ThirdParty:809 - exiting critical section [close project]
+2026-12-24 15:14:09,158 [INFO] PinOutPanel:1435 - setPackage(No Configuration,No Configuration)
+2026-12-24 15:14:09,179 [WARN] IpParametersView:138 - Warning: This peripheral hasn't parameters
+2026-12-24 15:14:09,188 [WARN] MainPanel:236 - <html><b><center>Warning: This peripheral has no parameters to be configured<br></b></html>
+2026-12-24 15:14:09,208 [WARN] IpParametersView:138 - Warning: This peripheral hasn't parameters
+2026-12-24 15:14:09,229 [WARN] MainPanel:236 - <html><b><center>Warning: This peripheral has no parameters to be configured<br></b></html>
+2026-12-24 15:14:09,232 [INFO] UtilMem:74 - Begin LoadConfig() Used Memory: 624879880 Bytes (1034944512)
+2026-12-24 15:14:09,232 [INFO] MicroXplorer:442 - Change Database Path : 
+2026-12-24 15:14:09,232 [INFO] MicroXplorer:472 - Change Database Version : DB.6.0.21
+2026-12-24 15:14:09,232 [INFO] OpenFileManager:303 - Change cursor
+2026-12-24 15:14:09,279 [INFO] RulesReader:52 - Compatibility file has been processed (237 Rules)
+2026-12-24 15:14:18,256 [INFO] RtosManager:470 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS_M7
+2026-12-24 15:14:18,256 [INFO] RtosManager:470 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS_M7
+2026-12-24 15:14:18,256 [INFO] RtosManager:470 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS_M7
+2026-12-24 15:14:18,256 [INFO] RtosManager:470 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS_M7
+2026-12-24 15:14:18,256 [WARN] ModelIntegratedComponent:182 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2026-12-24 15:14:18,260 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,260 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,261 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [INFO] RtosManager:470 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS_M4
+2026-12-24 15:14:18,268 [INFO] RtosManager:470 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS_M4
+2026-12-24 15:14:18,268 [INFO] RtosManager:470 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS_M4
+2026-12-24 15:14:18,268 [INFO] RtosManager:470 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS_M4
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:182 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,268 [WARN] ModelIntegratedComponent:51 - No mode defined for component null
+2026-12-24 15:14:18,296 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (RCC) : Parameter (DSIFreq_Value) has invalid value (62500000)
+2026-12-24 15:14:18,296 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (RCC) : Invalid parameter (FamilyName)
+2026-12-24 15:14:18,296 [INFO] ImportTextPane:162 - (OptionalMessage_ERROR) IP (RCC) : Parameter (USBFreq_Value) has invalid value (96000000)
+2026-12-24 15:14:18,478 [INFO] UtilMem:74 - End LoadConfig() Used Memory: 698295624 Bytes (1034944512)
+2026-12-24 15:14:18,486 [WARN] ThirdParty:762 - waiting for thirdparty lock release [change project]
+2026-12-24 15:14:18,486 [INFO] ThirdParty:764 - entering critical section [change project]
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2026-12-24 15:14:18,486 [INFO] ThirdParty:952 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2026-12-24 15:14:18,486 [INFO] ThirdParty:770 - exiting critical section [change project]
+2026-12-24 15:14:19,251 [INFO] PinOutPanel:1435 - setPackage(No Configuration,No Configuration)
+2026-12-24 15:14:19,257 [INFO] PinOutPanel:1435 - setPackage(STM32H747XIHx,TFBGA240)
+2026-12-24 15:14:20,380 [INFO] UtilMem:74 - Before build in PCC Used Memory: 907931160 Bytes (1034944512)
+2026-12-24 15:14:20,759 [INFO] SharedServices:72 - Folder for power plug-in: C:/Users/redmi/.stm32cubemx/plugins/power
+2026-12-24 15:14:20,790 [INFO] SharedServices:72 - Folder for power plug-in: C:/Users/redmi/.stm32cubemx/plugins/power
+2026-12-24 15:14:20,882 [INFO] SharedServices:72 - Folder for power plug-in: C:/Users/redmi/.stm32cubemx/plugins/power
+2026-12-24 15:14:20,894 [INFO] SharedServices:72 - Folder for power plug-in: C:/Users/redmi/.stm32cubemx/plugins/power
+2026-12-24 15:14:20,957 [INFO] UtilMem:74 - After build in PCC Used Memory: 784372824 Bytes (1034944512)
+2026-12-24 15:14:20,972 [INFO] ApiDbMcu:458 - Load IP Config File for FATFS
+2026-12-24 15:14:21,004 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,005 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,005 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,005 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,005 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,005 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,005 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,006 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,006 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,006 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,006 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,007 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,007 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,008 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,008 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,008 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,008 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,009 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,009 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,009 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,009 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,009 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,010 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,010 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,010 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,010 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,011 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,011 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,011 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,011 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,012 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,012 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,012 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,012 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,013 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,013 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,014 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,014 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,015 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,015 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,016 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,016 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,017 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,017 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,018 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,018 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,019 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,019 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,019 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,020 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,020 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,021 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,021 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,022 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,022 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,023 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,023 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,024 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,024 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,025 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,025 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,027 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,027 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,028 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,028 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,029 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,029 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,030 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,031 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,032 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,032 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,032 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,033 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,033 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,035 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,035 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,036 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,037 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,038 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,039 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,047 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,047 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,047 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,047 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,047 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,047 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,047 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,047 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,047 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,047 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,057 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,057 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,057 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,057 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,057 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,057 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,057 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,067 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,067 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,067 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2026-12-24 15:14:21,087 [INFO] ApiDbMcu:458 - Load IP Config File for PDM2PCM
+2026-12-24 15:14:21,087 [INFO] ApiDbMcu:458 - Load IP Config File for PDM2PCM
+2026-12-24 15:14:21,130 [INFO] OpenFileManager:323 - Restore cursor
+2026-12-24 15:23:10,018 [INFO] Activator:170 - 
+
+
+2026-12-24 15:23:10,018 [INFO] Activator:171 - !SESSION log4j initialized
+2026-12-24 15:58:58,815 [INFO] Activator:170 - 
+
+
+2026-12-24 15:58:58,815 [INFO] Activator:171 - !SESSION log4j initialized
+2026-12-24 16:15:23,269 [INFO] Activator:170 - 
+
+
+2026-12-24 16:15:23,272 [INFO] Activator:171 - !SESSION log4j initialized
