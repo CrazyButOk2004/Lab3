@@ -407,6 +407,9 @@ Error_Handler();
 
   uint8_t dst2[512] = {0};
   HAL_SD_ReadBlocks(&hsd1, dst2, 0, 1, 1000);
+
+  HAL_SD_ReadBlock(&hsd1,dst2,0,67,67);
+  HAL_SD_WriteBlock(&hsd1,dst,add,1,1000);
   //DrawSquareFromTask();
 
 
