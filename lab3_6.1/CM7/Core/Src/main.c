@@ -405,6 +405,8 @@ Error_Handler();
       f_mount(NULL, "0:/", 0);
   }
 
+  uint8_t dst2[512] = {0};
+  HAL_SD_ReadBlocks(&hsd1, dst2, 0, 1, 1000);
   //DrawSquareFromTask();
 
 
